@@ -28,6 +28,15 @@
   color: #61dafb;
 }
 
+.blank{
+
+  color: rgb(76, 0, 255);
+}
+
+.container{
+  color: rgb(0, 187, 255);
+}
+
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);
